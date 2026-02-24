@@ -1,0 +1,112 @@
+Tema 6: OCP + DIP
+Nivel: Arquitectónico (máxima complejidad conceptual)
+Enfoque: Extensibilidad estructural profunda 
+y arquitectura estable.
+Preguntas guía:
+
+OCP - Principio de Abierto/Cerrado
+Bertrand Meyer en 1988.
+Significado
+Abierto: Puedes agregar nuevas funcionalidades
+Cerrado: No necesitas modificar el código existente
+
+OCP (violado) -> Cada vez que agregas un cliente, controlado en
+	switches o condicionales
+------ Code 1.1.cs ---------------------------------------------
+				
+OCP (cumplido) -> Cuando se agrega una clase que este heredando
+	o que este controlada por una interface, aunque no en todos 
+	los lenguajes es necesario (ejemplo Python)
+------ Code 1.2.cs ---------------------------------------------
+		
+Descripción
+Herencia: Crear subclases que extiendan comportamiento
+Interfaces/Abstractas: Definir contratos que implementen nuevas clases
+Patrones: Strategy, Template Method, Decorator
+Composición: Inyectar comportamientos
+
+Ventajas de OCP
+	* Código más estable (no se rompe lo existente)
+	* Mantenimiento más fácil
+	* Escalabilidad
+	* Reduce riesgos de bugs
+
+---------------------------------------
+DIP - Principio de Inversión de Dependencias
+El Principio de Inversión de Dependencias es uno de 
+los cinco principios SOLID del diseño orientado a 
+objetos, por Robert C. Martin
+
+* La primera afirmación indica que los módulos de alto 
+nivel no deben depender de los módulos de bajo nivel; 
+ambos deben depender de abstracciones. 
+
+La segunda afirmación establece que las abstracciones 
+no deben depender de los detalles; los detalles deben 
+depender de las abstracciones.
+
+- Alto nivel depende de bajo nivel directamente
+------ Code 2.1.cs ---------------------------------------------
+
+- Dependen de abstracciones o interfaces
+------ Code 2.1.cs ---------------------------------------------
+		
+1. ¿Se puede cumplir OCP sin DIP? 
+	Sí, es posible. Son principios independientes que 
+	pueden aplicarse por separado. Se vio en las definiciones
+	pero como seria los dos juntos?
+------ Code 3.0.cs ---------------------------------------------
+
+2. ¿Qué ocurre si OCP se aplica superficialmente?
+	* Sobre-ingeniería (Demasiada complejidad en algo simple),
+	Abstracciones mal diseñadas que dificultan más que facilitan 
+	el cambio. Falsa sensación de cumplimiento.
+
+--Caso que dificultan el cambio
+------ Code 3.1.cs ---------------------------------------------
+
+3. ¿Cómo fluye la dependencia en una arquitectura limpia?
+// Codigo Simple
+------ Code 4.1.cs ---------------------------------------------
+
+// Arquitectura limpia + OCP + DIP
+------ Code 4.2.cs ---------------------------------------------
+
+// Patron Strategy
+------ Code 5.0.cs ---------------------------------------------
+------ Code 5.1.cs ---------------------------------------------
+
+4. ¿Qué decisiones arquitectónicas emergen?
+	* Como los scripts no van ha ser pequeños se opta por el diseño de OCP + DIP + Arquitectura limpia,
+	ademas porque no va ser un codigo que va estar con pocas modificacion y se va estar agregando 
+	nuevos analizadores	
+
+5. ¿Cuáles son los costos reales?
+	* Más Código Inicial (Dividir codigo en mas clases), 
+	pero puede ser relativo porque el mismo codigo en clases
+	simples
+	
+	* Tiempo de Desarrollo
+	Tareas: Nueva funcionalidad, Leer código nuevo, Debuggear siempre dara
+	menor tiempo sin patrones que con OCP + DIP
+	
+	* Abstracciones mal diseñadas Cuando la abstracción no 
+	representa la realidad El código se vuelve más confuso 
+	que sin ella o restringen mas de lo necesario
+	
+	* Mas capas: Debugging más difícil, Mayor Curva de 
+	Aprendizaje, Costo de Mantenimiento, mantener mas sub 
+	division de clases
+		
+Más clases
+Mayor abstracción
+Complejidad accidental
+6. ¿En qué contextos NO vale la pena aplicar esta combinación?
+	* Si son scripts o programas pequeños
+	* Si el no código cambiará frecuentemente, y hay múltiples 
+	implementaciones reales	
+	* Si son funciones deterministas puras (Como sumas, 
+	multiplicaciones..) no se debe 
+	* Prototipos y PoCs (Proof of Concepts, Pruebas de conceptos)
+	* Cuando hay deuda tecnica, debido a malas implementaciones 
+	de patrones y mal uso de abstracciones

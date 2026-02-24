@@ -1,0 +1,64 @@
+Entregables (Obligatorios)
+📁 Repositorio Git
+Cada equipo deberá compartir un repositorio que contenga:
+Código antes de aplicar los principios.
+Código después de la refactorización.
+Diagramas de clases correspondientes a ambos estados.
+
+📄 Archivo README
+Guiado por IA y Debe incluir:
+Dominio elegido: (ej. e-commerce, reservas, streaming, logística, etc.).
+	- ANALISIS DE CODIGO DE ESTUDIANTES (RESULTADOS DE APRENDIZAJE)
+Principios aplicados: OCP, DIP, Patron Strategy, Arquitectura limpla 
+Descripción del problema inicial:
+	- Debido a las constantes nuevas herramientas para analisis de 
+	codigo, al codigo existente en el cual se estan inyectando errores
+	vez tras vez al implementar una nueva herramienta para analizar 
+	codigo, se opta por refactorizar utilizando los principios
+	anteriormente mencionados
+Justificación breve de decisiones de diseño: 
+
+🧠 Estructura Mínima de la Exposición
+Cada equipo deberá construir una narrativa técnica 
+compuesta por:
+1. Definición breve de los principios (máx. 3 minutos).
+2. Presentación del problema inicial.
+3. Modelo y código que incumplen los principios.
+4. Consecuencias del mal diseño.
+5. Refactorización aplicando los principios.
+6. Comparación antes vs después.
+7. Discusión de trade-offs y costos reales.
+
+⏱️ Dinámica de la Sesión
+Tiempo total por equipo: 25 minutos
+15 minutos de exposición.
+10 minutos de discusión técnica.
+Cada equipo deberá formular un reto técnico a otro 
+equipo asignado al azar.
+El equipo retado deberá responder con base en su diseño 
+presentado.
+Los demás equipos actuarán como críticos técnicos.
+El docente cerrará cada bloque conectando los principios 
+con una visión arquitectónica más amplia.
+
+📊 Evaluación
+Criterio
+Peso	Claridad del problema y refactorización		20%
+	Uso efectivo de código y diagramas				20%
+	Correcta aplicación de principios				20%
+	Discusión técnica y defensa argumentativa		40%
+La discusión evaluará la capacidad de:
+	Justificar decisiones.
+	Reconocer limitaciones.
+	Argumentar técnicamente.
+	Defender el diseño ante crítica.
+
+📌 Consideraciones Finales
+No se evaluará cantidad de código, sino calidad del 
+diseño.
+Se espera actitud crítica, técnica y participativa.
+La profundidad conceptual será proporcional al nivel 
+del equipo.
+No es necesario tener un prototipo sobre el dominio 
+elegido. Un par de clases bien definidas bastará para 
+ejemplificar muy bien los principios.
